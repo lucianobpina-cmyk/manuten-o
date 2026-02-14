@@ -1,0 +1,8 @@
+{
+  "name": "Gemini Multi-Modal Workspace",
+  "description": "A comprehensive workbench for exploring Gemini's advanced capabilities including multi-modal chat, high-quality image generation, Veo video creation, and low-latency live audio interaction.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
